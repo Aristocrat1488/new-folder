@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>We Stand By Your Side — Fraud Support & Guidance</title>
+  <meta name="description" content="Compassionate guidance for victims of financial fraud. Free first consultation. Documentation support and assistance with official institutions in Canada & Australia." />
+  <style>
+    :root {
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --text: #0f172a; /* slate-900 */
+      --muted: #475569; /* slate-600 */
+      --brand: #0ea5e9; /* sky-500 */
+      --brand-dark: #0284c7; /* sky-600 */
+      --accent: #10b981; /* emerald-500 */
+      --danger: #ef4444; /* red-500 */
+      --radius: 18px;
+    }
+    html, body {height: 100%;}
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Noto Sans", "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text); background: linear-gradient(180deg, #eaf4fb 0%, var(--bg) 35%);
+    }
+    .container {max-width: 1100px; margin: 0 auto; padding: 20px;}
+    /* HERO */
+    .hero {display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center; padding: 24px 0 10px;}
+    .badge {display: inline-flex; align-items: center; gap: 8px; background: #e0f2fe; color: #075985; border-radius: 999px; padding: 8px 14px; font-weight: 600; font-size: 14px;}
+    h1 {font-size: clamp(28px, 4.5vw, 44px); line-height: 1.15; margin: 14px 0 12px;}
+    .sub {font-size: clamp(16px, 2.4vw, 20px); color: var(--muted); max-width: 58ch;}
+    .hero-media {position: relative;}
+    .hero-card {background: var(--card); border-radius: var(--radius); box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); overflow: hidden;}
+    .hero-card img {display: block; width: 100%; height: auto;}
+    .assurances {display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px;}
+    .assurances span {display: inline-flex; align-items: center; gap: 8px; background: #ecfeff; color: #164e63; padding: 8px 12px; border-radius: 10px; font-size: 14px;}
+
+    /* BENEFITS */
+    .benefits {display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 34px 0;}
+    .card {background: var(--card); border-radius: var(--radius); padding: 20px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);} 
+    .card h3 {margin: 0 0 6px; font-size: 20px;}
+    .card p {margin: 0; color: var(--muted); font-size: 16px;}
+
+    /* FORM */
+    .form-wrap {display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; margin: 16px 0 30px;}
+    .form-panel {background: var(--card); border-radius: var(--radius); padding: 22px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);} 
+    .form-panel h2 {margin: 0 0 6px;}
+    form {display: grid; gap: 14px;}
+    label {font-weight: 600; font-size: 15px;}
+    input, textarea, select {width: 100%; padding: 14px 12px; border: 1.5px solid #cbd5e1; border-radius: 12px; font-size: 16px;}
+    input:focus, textarea:focus {outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(14,165,233,0.2);} 
+    .row {display: grid; grid-template-columns: 1fr 1fr; gap: 12px;}
+
+    .btn {appearance: none; border: 0; border-radius: 999px; padding: 14px 18px; font-weight: 700; font-size: 16px; cursor: pointer;}
+    .btn-primary {background: var(--brand); color: #fff;}
+    .btn-primary:hover {background: var(--brand-dark);} 
+    .btn-ghost {background: #e2fbe8; color: #065f46;}
+
+    .note {font-size: 14px; color: var(--muted);} 
+
+    /* TESTIMONIALS */
+    .testimonials {display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 12px 0 40px;}
+    .quote {background: var(--card); border-left: 6px solid var(--accent); border-radius: 12px; padding: 18px 20px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);} 
+    .quote p {margin: 0 0 8px; font-size: 17px;}
+    .quote .attribution {color: var(--muted); font-size: 15px;}
+
+    /* FOOTER */
+    footer {padding: 24px 0 60px; color: var(--muted);}
+
+    /* RESPONSIVE */
+    @media (max-width: 960px) {
+      .hero {grid-template-columns: 1fr;}
+      .benefits {grid-template-columns: 1fr;}
+      .form-wrap {grid-template-columns: 1fr;}
+      .testimonials {grid-template-columns: 1fr;}
+      .row {grid-template-columns: 1fr;}
+    }
+  </style>
+</head>
+<body>
+  <header class="container" role="banner">
+    <div class="hero" aria-label="Intro">
+      <div>
+        <span class="badge" aria-label="Regions">🇨🇦 Canada • 🇦🇺 Australia</span>
+        <h1>You don't have to face financial challenges alone</h1>
+        <p class="sub">We provide compassionate guidance for people affected by financial fraud or misleading investments. Our team helps with documentation, prepares reports and complaints, and supports you with official institutions — step by step.</p>
+        <div class="assurances" aria-label="Assurances">
+          <span>✔️ Free first consultation</span>
+          <span>✔️ Documentation support</span>
+          <span>✔️ Assistance with official institutions</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-card" aria-hidden="true">
+          <!-- Replace the image src with your own safe, human‑centric photo (no crypto logos/coins). -->
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1600&auto=format&fit=crop" alt="Friendly professional speaking with a client" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <!-- BENEFITS -->
+    <section class="benefits" aria-label="Why choose us">
+      <article class="card">
+        <h3>Document Preparation</h3>
+        <p>We organize your paperwork, draft clear timelines, and prepare submissions tailored to your situation.</p>
+      </article>
+      <article class="card">
+        <h3>Consumer Rights Guidance</h3>
+        <p>We explain your options, outline next steps, and help communicate with relevant institutions in Canada and Australia.</p>
+      </article>
+      <article class="card">
+        <h3>Support Until the End</h3>
+        <p>From first conversation to final response, our team stays by your side. No unrealistic promises — just practical help.</p>
+      </article>
+    </section>
+
+    <!-- FORM + INFO -->
+    <section class="form-wrap" aria-label="Request help form">
+      <div class="form-panel">
+        <h2>Get Help Today</h2>
+        <p class="note">Fill in the form and our experts will contact you shortly. Your first consultation is free.</p>
+        <form id="helpForm" action="submit_form.php" method="POST" novalidate>
+          <div class="row">
+            <div>
+              <label for="firstName">First name</label>
+              <input id="firstName" name="firstName" type="text" autocomplete="given-name" required aria-required="true" />
+            </div>
+            <div>
+              <label for="lastName">Last name</label>
+              <input id="lastName" name="lastName" type="text" autocomplete="family-name" required aria-required="true" />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="e.g., +1 604 555 1234" required aria-required="true" />
+            </div>
+            <div>
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-required="true" />
+            </div>
+          </div>
+          <div>
+            <label for="country">Country</label>
+            <select id="country" name="country" required aria-required="true">
+              <option value="" disabled selected>Select your country</option>
+              <option>Canada</option>
+              <option>Australia</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Short description (optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Share only what you're comfortable sharing."></textarea>
+          </div>
+          <input type="hidden" name="source" value="landing-page" />
+          <button class="btn btn-primary" type="submit">Request Free Consultation</button>
+          <p class="note">By submitting this form you agree to be contacted about your case. We do not guarantee recovery of funds and we never ask for upfront payment.</p>
+          <p class="note" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <aside class="card" aria-label="How we work">
+        <h3>How we work</h3>
+        <ol style="padding-left:18px; line-height:1.6;">
+          <li><strong>Free call:</strong> We listen and outline realistic steps.</li>
+          <li><strong>Documents:</strong> We help prepare timelines, evidence, and formal complaints.</li>
+          <li><strong>Submission:</strong> We assist with submitting to the appropriate institutions.</li>
+          <li><strong>Follow‑through:</strong> We stay with you until a response is received.</li>
+        </ol>
+        <div class="assurances" style="margin-top:10px;">
+          <span>No unrealistic promises</span>
+          <span>Privacy first</span>
+          <span>Senior‑friendly</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" aria-label="Testimonials">
+      <figure class="quote">
+        <p>"I felt overwhelmed, but they helped me organize my documents and explained each step clearly."</p>
+        <figcaption class="attribution">— Anna M., 64</figcaption>
+      </figure>
+      <figure class="quote">
+        <p>"Professional, calm, and honest. No false promises — just real support through the process."</p>
+        <figcaption class="attribution">— Robert T., 71</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="container" role="contentinfo">
+    <p class="note">Disclaimer: We provide guidance, documentation assistance, and support communicating with relevant institutions. We do not provide financial advice and we do not guarantee outcomes or recovery of funds.</p>
+    <p class="note">© <span id="year"></span> Your Company Name • Serving clients in Canada & Australia</p>
+  </footer>
+
+  <script>
+    // Update year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Gentle client-side validation + success message (works with Formspree and most form handlers)
+    const form = document.getElementById('helpForm');
+    const statusEl = document.getElementById('formStatus');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      statusEl.textContent = '';
+
+      // Basic validation for seniors: clear messages, big contrasts
+      const required = ['firstName','lastName','phone','email','country'];
+      for (const id of required) {
+        const el = document.getElementById(id);
+        if (!el.value || (id==='country' && !el.value)) {
+          el.focus();
+          statusEl.style.color = getComputedStyle(document.documentElement).getPropertyValue('--danger');
+          statusEl.textContent = 'Please complete all required fields.';
+          return;
+        }
+      }
+
+      // Submit via fetch
+      const data = new FormData(form);
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' }});
+        if (res.ok) {
+          statusEl.style.color = getComputedStyle(document.documentElement).getPropertyValue('--accent');
+          statusEl.textContent = 'Thank you. Your request has been sent. We will contact you shortly.';
+          form.reset();
+        } else {
+          statusEl.style.color = getComputedStyle(document.documentElement).getPropertyValue('--danger');
+          statusEl.textContent = 'Something went wrong. Please try again or call us directly.';
+        }
+      } catch(err) {
+        statusEl.style.color = getComputedStyle(document.documentElement).getPropertyValue('--danger');
+        statusEl.textContent = 'Network error. Please check your internet connection or try again later.';
+      }
+    });
+  </script>
+</body>
+</html>
